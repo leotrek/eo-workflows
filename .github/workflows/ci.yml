@@ -40,7 +40,7 @@ jobs:
           fi
   contributions:
     needs: discover
-    if: needs.discover.outputs.matrix != '{"directory": []}'
+    if: ${{ fromJSON(needs.discover.outputs.matrix).directory[0] != null }}
     strategy:
       fail-fast: false
       matrix: ${{ fromJSON(needs.discover.outputs.matrix) }}

@@ -18,3 +18,10 @@ def test_complete_contributions_only(tmp_path):
     reserved.mkdir()
     (reserved / "README.md").write_text("Reserved")
     assert module.discover() == sorted(complete)
+
+
+def test_ci_yaml_parses():
+    import yaml
+
+    for path in Path(".github").rglob("*.yml"):
+        assert isinstance(yaml.safe_load(path.read_text()), dict)
