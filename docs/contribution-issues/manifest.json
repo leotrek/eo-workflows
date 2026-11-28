@@ -6,26 +6,10 @@
     "milestone": "Active Wildfire Intelligence",
     "labels": [
       "workflow",
-      "reference-application",
-      "earth-observation",
-      "containerization",
-      "docker",
-      "arm64",
-      "amd64",
-      "edge-computing",
-      "space-computing",
-      "performance",
-      "data-reduction",
-      "testing",
-      "help wanted",
-      "enhancement",
-      "advanced",
-      "active-fire-detection",
       "wildfire",
-      "geospatial",
-      "preprocessing",
-      "postprocessing",
-      "inference"
+      "active-fire-detection",
+      "help wanted",
+      "intermediate"
     ]
   },
   {
@@ -35,26 +19,10 @@
     "milestone": "Active Wildfire Intelligence",
     "labels": [
       "workflow",
-      "reference-application",
-      "earth-observation",
-      "containerization",
-      "docker",
-      "arm64",
-      "amd64",
-      "edge-computing",
-      "space-computing",
-      "performance",
-      "data-reduction",
-      "testing",
-      "help wanted",
-      "enhancement",
-      "advanced",
-      "segmentation",
       "wildfire",
-      "geospatial",
-      "preprocessing",
-      "postprocessing",
-      "inference"
+      "segmentation",
+      "help wanted",
+      "intermediate"
     ]
   },
   {
@@ -64,25 +32,10 @@
     "milestone": "Burned-Area Analysis",
     "labels": [
       "workflow",
-      "reference-application",
-      "earth-observation",
-      "containerization",
-      "docker",
-      "arm64",
-      "amd64",
-      "edge-computing",
-      "space-computing",
-      "performance",
-      "data-reduction",
-      "testing",
-      "help wanted",
-      "enhancement",
-      "advanced",
-      "burned-area-mapping",
       "wildfire",
-      "geospatial",
-      "preprocessing",
-      "postprocessing"
+      "burned-area-mapping",
+      "help wanted",
+      "beginner"
     ]
   },
   {
@@ -92,26 +45,10 @@
     "milestone": "Thermal and Multisensor Intelligence",
     "labels": [
       "workflow",
-      "reference-application",
-      "earth-observation",
-      "containerization",
-      "docker",
-      "arm64",
-      "amd64",
-      "edge-computing",
-      "space-computing",
-      "performance",
-      "data-reduction",
-      "testing",
-      "help wanted",
-      "enhancement",
-      "advanced",
-      "thermal-anomaly",
       "wildfire",
-      "geospatial",
-      "preprocessing",
-      "postprocessing",
-      "inference"
+      "thermal-anomaly",
+      "help wanted",
+      "intermediate"
     ]
   },
   {
@@ -121,26 +58,10 @@
     "milestone": "Thermal and Multisensor Intelligence",
     "labels": [
       "workflow",
-      "reference-application",
-      "earth-observation",
-      "containerization",
-      "docker",
-      "arm64",
-      "amd64",
-      "edge-computing",
-      "space-computing",
-      "performance",
-      "data-reduction",
-      "testing",
-      "help wanted",
-      "enhancement",
-      "advanced",
-      "multisensor",
       "wildfire",
-      "geospatial",
-      "preprocessing",
-      "postprocessing",
-      "inference"
+      "multisensor",
+      "help wanted",
+      "advanced"
     ]
   },
   {
@@ -150,25 +71,10 @@
     "milestone": "Geospatial Intelligence Products",
     "labels": [
       "workflow",
-      "reference-application",
-      "earth-observation",
-      "containerization",
-      "docker",
-      "arm64",
-      "amd64",
-      "edge-computing",
-      "space-computing",
-      "performance",
-      "data-reduction",
-      "testing",
-      "help wanted",
-      "enhancement",
-      "advanced",
-      "fire-perimeter",
       "wildfire",
-      "geospatial",
-      "preprocessing",
-      "postprocessing"
+      "fire-perimeter",
+      "help wanted",
+      "beginner"
     ]
   },
   {
@@ -178,26 +84,10 @@
     "milestone": "Wildfire Forecasting",
     "labels": [
       "workflow",
-      "reference-application",
-      "earth-observation",
-      "containerization",
-      "docker",
-      "arm64",
-      "amd64",
-      "edge-computing",
-      "space-computing",
-      "performance",
-      "data-reduction",
-      "testing",
-      "help wanted",
-      "enhancement",
-      "advanced",
-      "forecasting",
       "wildfire",
-      "geospatial",
-      "preprocessing",
-      "postprocessing",
-      "inference"
+      "forecasting",
+      "help wanted",
+      "advanced"
     ]
   },
   {
@@ -207,22 +97,10 @@
     "milestone": "Workflow Performance Evaluation",
     "labels": [
       "benchmark",
-      "reference-application",
-      "earth-observation",
-      "containerization",
-      "docker",
-      "arm64",
-      "amd64",
-      "edge-computing",
-      "space-computing",
       "performance",
-      "data-reduction",
-      "testing",
+      "energy-efficiency",
       "help wanted",
-      "enhancement",
-      "advanced",
-      "performance",
-      "energy-efficiency"
+      "intermediate"
     ]
   }
 ]
