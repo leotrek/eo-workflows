@@ -1,9 +1,7 @@
 # end-to-end active wildfire detection workflow
 
-Reserved independent contribution; no workflow implementation is provided yet.
+Reserved for independent community implementation.
 
-Accept independently supplied optical or multispectral satellite imagery and produce compact geolocated active-fire alerts.
+Contribution: [#1](https://github.com/leotrek/eo-workflows/issues/1)
 
-See [issue draft](../../../docs/contribution-issues/01-active-fire-detection.md) and docs/roadmap.md for publication status.
-
-Own the complete input-to-output execution path, dependencies, containers, tests and examples here. No dependency on another contribution or LeoTrek repository is permitted.
+Own all inputs, processing, outputs, dependencies, containers, tests, examples and documentation here. No dependency on another contribution or LeoTrek repository is permitted.

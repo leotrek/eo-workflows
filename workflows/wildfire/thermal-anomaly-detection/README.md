@@ -1,9 +1,7 @@
 # end-to-end thermal anomaly detection workflow
 
-Reserved independent contribution; no workflow implementation is provided yet.
+Reserved for independent community implementation.
 
-Detect potential fire hotspots from suitable thermal infrared observations without equating every anomaly with wildfire.
+Contribution: [#4](https://github.com/leotrek/eo-workflows/issues/4)
 
-See [issue draft](../../../docs/contribution-issues/04-thermal-anomaly-detection.md) and docs/roadmap.md for publication status.
-
-Own the complete input-to-output execution path, dependencies, containers, tests and examples here. No dependency on another contribution or LeoTrek repository is permitted.
+Own all inputs, processing, outputs, dependencies, containers, tests, examples and documentation here. No dependency on another contribution or LeoTrek repository is permitted.

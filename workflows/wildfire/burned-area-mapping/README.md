@@ -1,9 +1,7 @@
 # end-to-end burned-area mapping workflow
 
-Reserved independent contribution; no workflow implementation is provided yet.
+Reserved for independent community implementation.
 
-Map areas affected by previous fires from pre-fire and post-fire observations, distinct from active-fire detection.
+Contribution: [#3](https://github.com/leotrek/eo-workflows/issues/3)
 
-See [issue draft](../../../docs/contribution-issues/03-burned-area-mapping.md) and docs/roadmap.md for publication status.
-
-Own the complete input-to-output execution path, dependencies, containers, tests and examples here. No dependency on another contribution or LeoTrek repository is permitted.
+Own all inputs, processing, outputs, dependencies, containers, tests, examples and documentation here. No dependency on another contribution or LeoTrek repository is permitted.

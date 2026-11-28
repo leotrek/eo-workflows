@@ -1,9 +1,7 @@
 # end-to-end wildfire segmentation workflow
 
-Reserved independent contribution; no workflow implementation is provided yet.
+Reserved for independent community implementation.
 
-Transform independently supplied EO imagery into georeferenced pixel-level active-fire products.
+Contribution: [#2](https://github.com/leotrek/eo-workflows/issues/2)
 
-See [issue draft](../../../docs/contribution-issues/02-wildfire-segmentation.md) and docs/roadmap.md for publication status.
-
-Own the complete input-to-output execution path, dependencies, containers, tests and examples here. No dependency on another contribution or LeoTrek repository is permitted.
+Own all inputs, processing, outputs, dependencies, containers, tests, examples and documentation here. No dependency on another contribution or LeoTrek repository is permitted.

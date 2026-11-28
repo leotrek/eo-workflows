@@ -1,9 +1,7 @@
 # end-to-end wildfire perimeter mapping workflow
 
-Reserved independent contribution; no workflow implementation is provided yet.
+Reserved for independent community implementation.
 
-Transform independently supplied georeferenced probability maps or segmentation masks into compact geographic perimeter products.
+Contribution: [#6](https://github.com/leotrek/eo-workflows/issues/6)
 
-See [issue draft](../../../docs/contribution-issues/06-fire-perimeter-mapping.md) and docs/roadmap.md for publication status.
-
-Own the complete input-to-output execution path, dependencies, containers, tests and examples here. No dependency on another contribution or LeoTrek repository is permitted.
+Own all inputs, processing, outputs, dependencies, containers, tests, examples and documentation here. No dependency on another contribution or LeoTrek repository is permitted.

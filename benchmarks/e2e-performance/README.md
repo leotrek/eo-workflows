@@ -1,9 +1,7 @@
 # end-to-end EO workflow performance benchmarking
 
-Reserved independent contribution; no workflow implementation is provided yet.
+Reserved for independent community implementation.
 
-Provide standalone reproducible EO workflow benchmarking on Raspberry Pi, Jetson, AMD64 CPUs, ARM64 devices and optional GPU workstations.
+Contribution: [#8](https://github.com/leotrek/eo-workflows/issues/8)
 
-See [issue draft](../../docs/contribution-issues/08-e2e-performance.md) and docs/roadmap.md for publication status.
-
-Own the complete input-to-output execution path, dependencies, containers, tests and examples here. No dependency on another contribution or LeoTrek repository is permitted.
+Own all inputs, processing, outputs, dependencies, containers, tests, examples and documentation here. No dependency on another contribution or LeoTrek repository is permitted.
