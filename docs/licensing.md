@@ -1,0 +1,3 @@
+# Licensing
+
+The existing repository LICENSE and sibling eo-toolkit/eo-models LICENSE files are Apache-2.0. No separate approved licensing policy was located in the inspected EO repositories. Retain Apache-2.0; maintainer review remains appropriate before release. Track source, datasets, model architecture, pretrained weights and base images independently. The reference generates its own data and uses no pretrained weights. Record version, upstream source, license, redistribution restrictions and checksums in each contribution LICENSES.md. Never infer weight permission from architecture code licensing.

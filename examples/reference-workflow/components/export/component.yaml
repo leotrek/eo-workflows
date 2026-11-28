@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0",
+  "id": "export",
+  "name": "Export",
+  "version": "0.1.0",
+  "category": "postprocessing",
+  "description": "Synthetic reference export stage",
+  "execution": {
+    "command": [
+      "python",
+      "components/export/main.py"
+    ],
+    "network_required": false
+  },
+  "container": {
+    "image": "eo-reference-export:local",
+    "architectures": [
+      "amd64",
+      "arm64"
+    ]
+  },
+  "inputs": [
+    {
+      "name": "index",
+      "format": "geotiff"
+    }
+  ],
+  "outputs": [
+    {
+      "name": "mask",
+      "format": "geotiff"
+    }
+  ],
+  "limitations": [
+    "Synthetic numerical demonstration only"
+  ]
+}

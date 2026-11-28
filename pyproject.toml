@@ -1,0 +1,29 @@
+[build-system]
+requires = ["hatchling>=1.26,<2"]
+build-backend = "hatchling.build"
+[project]
+name = "eo-workflows"
+version = "0.1.0"
+description = "Standalone containerized Earth Observation workflow contracts"
+requires-python = ">=3.11"
+license = "Apache-2.0"
+authors = [{name = "LeoTrek AI GmbH"}]
+dependencies = ["pydantic>=2.10,<3", "PyYAML>=6.0,<7", "typer>=0.15,<1"]
+[project.optional-dependencies]
+dev = ["pytest>=8,<10", "ruff==0.17.6", "mypy>=1.15,<2", "types-PyYAML", "build>=1.2,<2", "pre-commit>=4,<5", "jsonschema>=4,<5"]
+reference = ["numpy==2.2.6", "rasterio==1.4.3"]
+[project.scripts]
+eo-workflows = "eo_workflows.cli:app"
+[tool.hatch.build.targets.wheel]
+packages = ["src/eo_workflows"]
+[tool.pytest.ini_options]
+testpaths = ["tests", "examples/reference-workflow/tests", "examples/reference-workflow/components"]
+addopts = "--import-mode=importlib"
+[tool.ruff]
+line-length = 100
+[tool.mypy]
+python_version = "3.11"
+strict = true
+files = ["src"]
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I"]

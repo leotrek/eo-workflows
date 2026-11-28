@@ -1,0 +1,3 @@
+# Component Contracts
+
+component.schema.json defines identity, version, category, entry command, container architectures, ports, formats, configuration, network requirements, resources and limitations. Unknown resource quantities are null. Every executable consumes local manifests, validates files and emits output-manifest.json plus execution-result.json. Paths override defaults through --input, --output, --config or EO_INPUT, EO_OUTPUT, EO_CONFIG. Inputs are immutable. No interactive input, upload or central engine is required. Standard exits are 0 success, 1 failure, 2 invalid input, 3 missing dependencies, 4 unsupported hardware and 5 explicitly supported partial results. Execution results use full Artifact records, including identifier, media type and size.

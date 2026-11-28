@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Generated EO artifacts and local execution outputs
+examples/reference-workflow/output/
+*.tif
+*.tiff
+*.onnx
+*.pt
+*.pth

@@ -1,0 +1,24 @@
+name: Reference OCI smoke tests
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  containers:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build workflow and standalone stages
+        run: |
+          docker build -f examples/reference-workflow/Dockerfile -t eo-reference:ci .
+          for stage in prepare process export; do
+            docker build -f "examples/reference-workflow/components/$stage/Dockerfile" -t "eo-$stage:ci" .
+          done
+      - name: Execute offline with read-only inputs
+        run: |
+          mkdir -p /tmp/eo-output
+          chmod 777 /tmp/eo-output
+          docker run --rm --network none --read-only --tmpfs /tmp -v "$PWD/examples/reference-workflow/input:/input:ro" -v "$PWD/examples/reference-workflow/configs:/config:ro" -v /tmp/eo-output:/output eo-reference:ci --input /input --output /output --config /config/default.yaml
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install . && python scripts/validate_records.py --output /tmp/eo-output

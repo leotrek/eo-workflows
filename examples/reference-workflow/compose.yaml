@@ -1,0 +1,11 @@
+services:
+  reference:
+    build:
+      context: ../..
+      dockerfile: examples/reference-workflow/Dockerfile
+    command: ["--input", "/input", "--output", "/output", "--config", "/config/config.yaml"]
+    volumes:
+      - ./input:/input:ro
+      - ./configs:/config:ro
+      - ./output:/output
+    network_mode: none

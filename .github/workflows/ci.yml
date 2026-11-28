@@ -1,0 +1,60 @@
+name: Foundation and isolated contributions
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  foundation:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ['3.11', '3.13']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '${{ matrix.python }}'
+      - run: pip install -e '.[dev,reference]'
+      - run: ruff check . && ruff format --check . && mypy
+      - run: python -m pytest tests examples/reference-workflow/tests examples/reference-workflow/components
+      - run: python scripts/export_schemas.py --check
+      - run: python -m build
+  discover:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.changed.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - id: changed
+        env:
+          BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
+        run: |
+          if [ -n "$BASE" ] && git cat-file -e "$BASE" 2>/dev/null; then
+            echo "matrix=$(python scripts/contributions.py --base "$BASE")" >> "$GITHUB_OUTPUT"
+          else
+            echo "matrix=$(python scripts/contributions.py)" >> "$GITHUB_OUTPUT"
+          fi
+  contributions:
+    needs: discover
+    if: needs.discover.outputs.matrix != '{"directory": []}'
+    strategy:
+      fail-fast: false
+      matrix: ${{ fromJSON(needs.discover.outputs.matrix) }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python scripts/contributions.py --run '${{ matrix.directory }}'
+      - name: Build affected workflow image
+        env:
+          DIRECTORY: ${{ matrix.directory }}
+        run: |
+          if [ -f "$DIRECTORY/Dockerfile" ]; then
+            docker build -t eo-contribution:ci "$DIRECTORY"
+          fi

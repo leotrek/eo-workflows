@@ -1,0 +1,3 @@
+# Benchmark methodology template
+
+Record workload, input provenance, checksums, configuration, hardware, CPU/GPU, OS, dependency versions, runtime, warm/cold behavior, repetitions and clock. State whether container startup, model loading and output serialization are included. Keep individual run records; report aggregates with units and variability. Export against schemas/benchmark.schema.json. Do not replace unavailable values with zero. Empty input reduction is null. Negative reduction indicates expansion. Separate measured from estimated energy, with J/Wh, boundaries and instrumentation. Local benchmarks do not establish sensing-to-delivery latency, satellite communication improvement or wildfire accuracy.

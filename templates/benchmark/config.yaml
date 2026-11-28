@@ -1,0 +1,8 @@
+# Specify workload and measurement intent, never invented measurements.
+image_width: 32
+image_height: 32
+spectral_bands: 3
+repetitions: 5
+warmup_runs: 1
+measure_power: false
+measurement_boundary: local workflow subprocess execution

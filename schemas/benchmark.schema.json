@@ -1,0 +1,342 @@
+{
+  "$defs": {
+    "Energy": {
+      "additionalProperties": false,
+      "properties": {
+        "value": {
+          "minimum": 0,
+          "title": "Value",
+          "type": "number"
+        },
+        "unit": {
+          "title": "Unit",
+          "type": "string"
+        },
+        "estimated": {
+          "title": "Estimated",
+          "type": "boolean"
+        },
+        "boundaries": {
+          "title": "Boundaries",
+          "type": "string"
+        },
+        "instrumentation": {
+          "title": "Instrumentation",
+          "type": "string"
+        }
+      },
+      "required": [
+        "value",
+        "unit",
+        "estimated",
+        "boundaries",
+        "instrumentation"
+      ],
+      "title": "Energy",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0",
+      "default": "1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "workflow_id": {
+      "pattern": "^[a-z][a-z0-9-]*$",
+      "title": "Workflow Id",
+      "type": "string"
+    },
+    "workflow_version": {
+      "title": "Workflow Version",
+      "type": "string"
+    },
+    "components": {
+      "additionalProperties": {
+        "type": "string"
+      },
+      "title": "Components",
+      "type": "object"
+    },
+    "dataset": {
+      "title": "Dataset",
+      "type": "string"
+    },
+    "input_bytes": {
+      "minimum": 0,
+      "title": "Input Bytes",
+      "type": "integer"
+    },
+    "output_bytes": {
+      "minimum": 0,
+      "title": "Output Bytes",
+      "type": "integer"
+    },
+    "intermediate_bytes": {
+      "anyOf": [
+        {
+          "minimum": 0,
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Intermediate Bytes"
+    },
+    "hardware": {
+      "additionalProperties": true,
+      "title": "Hardware",
+      "type": "object"
+    },
+    "cpu": {
+      "title": "Cpu",
+      "type": "string"
+    },
+    "gpu": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Gpu"
+    },
+    "operating_system": {
+      "title": "Operating System",
+      "type": "string"
+    },
+    "container_runtime": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Container Runtime"
+    },
+    "environment": {
+      "title": "Environment",
+      "type": "string"
+    },
+    "execution_time_ms": {
+      "minimum": 0,
+      "title": "Execution Time Ms",
+      "type": "number"
+    },
+    "component_latency_ms": {
+      "additionalProperties": {
+        "minimum": 0,
+        "type": "number"
+      },
+      "default": {},
+      "title": "Component Latency Ms",
+      "type": "object"
+    },
+    "model_loading_ms": {
+      "anyOf": [
+        {
+          "minimum": 0,
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Model Loading Ms"
+    },
+    "preprocessing_ms": {
+      "anyOf": [
+        {
+          "minimum": 0,
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Preprocessing Ms"
+    },
+    "inference_ms": {
+      "anyOf": [
+        {
+          "minimum": 0,
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Inference Ms"
+    },
+    "postprocessing_ms": {
+      "anyOf": [
+        {
+          "minimum": 0,
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Postprocessing Ms"
+    },
+    "container_startup_ms": {
+      "anyOf": [
+        {
+          "minimum": 0,
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Container Startup Ms"
+    },
+    "throughput": {
+      "anyOf": [
+        {
+          "minimum": 0,
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Throughput"
+    },
+    "throughput_unit": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Throughput Unit"
+    },
+    "peak_memory_bytes": {
+      "anyOf": [
+        {
+          "minimum": 0,
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Peak Memory Bytes"
+    },
+    "cpu_utilization_percent": {
+      "anyOf": [
+        {
+          "maximum": 100,
+          "minimum": 0,
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Cpu Utilization Percent"
+    },
+    "gpu_utilization_percent": {
+      "anyOf": [
+        {
+          "maximum": 100,
+          "minimum": 0,
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Gpu Utilization Percent"
+    },
+    "power": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/Energy"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "energy": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/Energy"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "reduction_percentage": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Reduction Percentage"
+    },
+    "methodology": {
+      "title": "Methodology",
+      "type": "string"
+    },
+    "timestamp": {
+      "format": "date-time",
+      "title": "Timestamp",
+      "type": "string"
+    },
+    "latency_boundary": {
+      "default": "local workflow execution; excludes acquisition and delivery",
+      "title": "Latency Boundary",
+      "type": "string"
+    }
+  },
+  "required": [
+    "workflow_id",
+    "workflow_version",
+    "components",
+    "dataset",
+    "input_bytes",
+    "output_bytes",
+    "hardware",
+    "cpu",
+    "operating_system",
+    "environment",
+    "execution_time_ms",
+    "methodology",
+    "timestamp"
+  ],
+  "title": "Benchmark",
+  "type": "object"
+}

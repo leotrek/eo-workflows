@@ -1,0 +1,3 @@
+# Third-party provenance
+
+Source: Apache-2.0 (repository LICENSE). Synthetic data: generated locally, no external dataset. Model architecture/weights: none. NumPy 2.2.6: BSD-3-Clause, https://numpy.org/doc/stable/license.html. Rasterio 1.4.3: BSD-3-Clause, https://github.com/rasterio/rasterio/blob/1.4.3/LICENSE.txt; bundled native libraries retain upstream notices. python:3.11-slim includes Python PSF and Debian package licenses; record image digest and package notices for a release. The base multi-architecture image is pinned as python:3.11-slim@sha256:7032841967d07aa3353905945dc186901c89b6b319c61425f4439f677a4a8a34. Debian GDAL runtime and transitive native libraries retain their package licenses; native package versions should be captured for released images.

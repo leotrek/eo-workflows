@@ -1,0 +1,3 @@
+# Benchmarking
+
+Benchmark JSON records local elapsed time, component timing, artifact payload bytes, dataset, hardware/software, timestamp and methodology. Model loading, throughput, peak memory, utilization and energy remain null if unmeasured. Reduction percentage is (1-output_bytes/input_bytes)*100; empty input yields null, output expansion yields negative reduction. Energy requires J or Wh, power W, explicit estimated status, instrumentation and measurement boundaries. Reference timing includes synthetic preparation and process startup; reduction compares synthetic image payload against final raster payload. It excludes sensing, communication, downlink and result delivery. Synthetic runs establish no real wildfire accuracy or operational performance.

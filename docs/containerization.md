@@ -1,0 +1,5 @@
+# Containerization
+
+Build context is the repository root for reference Dockerfiles. Contribution-local containers should use their own directory as context unless documented otherwise. CPU images default to a non-root UID, with no network during processing. Mount inputs/config read-only and outputs writable by UID 10001. Use --network none --read-only --tmpfs /tmp. AMD64 and ARM64 support is conditional on dependency availability. Buildx can build both platforms; actual architecture validation must be reported separately. No automatic image publication, privileged mode, host networking or flight compatibility claims.
+
+The reference Dockerfiles currently build Rasterio against Debian's GDAL on ARM64 because the pinned Rasterio release lacks a compatible Linux ARM64 wheel. A multi-stage build keeps compilers and GDAL headers out of the runtime image; only GDAL runtime libraries remain. The Python multi-architecture base is pinned by digest. Native package repositories still affect rebuilds; no bit-for-bit reproducibility is claimed.

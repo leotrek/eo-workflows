@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0",
+  "id": "process",
+  "name": "Process",
+  "version": "0.1.0",
+  "category": "processing",
+  "description": "Synthetic reference process stage",
+  "execution": {
+    "command": [
+      "python",
+      "components/process/main.py"
+    ],
+    "network_required": false
+  },
+  "container": {
+    "image": "eo-reference-process:local",
+    "architectures": [
+      "amd64",
+      "arm64"
+    ]
+  },
+  "inputs": [
+    {
+      "name": "image",
+      "format": "geotiff"
+    }
+  ],
+  "outputs": [
+    {
+      "name": "index",
+      "format": "geotiff"
+    }
+  ],
+  "limitations": [
+    "Synthetic numerical demonstration only"
+  ]
+}

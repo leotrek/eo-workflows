@@ -1,0 +1,10 @@
+name: Report a reproducible defect
+description: Provide reproducible context and complete independent scope.
+body:
+  - type: textarea
+    id: details
+    attributes:
+      label: Scope, inputs, outputs, independent execution and reproduction
+      description: Include directory, contracts, tests, licensing, acceptance criteria and limitations. Maintainers consolidate support reports separately from contribution issues.
+    validations:
+      required: true

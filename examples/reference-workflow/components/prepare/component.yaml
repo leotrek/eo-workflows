@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0",
+  "id": "prepare",
+  "name": "Prepare",
+  "version": "0.1.0",
+  "category": "preprocessing",
+  "description": "Synthetic reference prepare stage",
+  "execution": {
+    "command": [
+      "python",
+      "components/prepare/main.py"
+    ],
+    "network_required": false
+  },
+  "container": {
+    "image": "eo-reference-prepare:local",
+    "architectures": [
+      "amd64",
+      "arm64"
+    ]
+  },
+  "inputs": [],
+  "outputs": [
+    {
+      "name": "image",
+      "format": "geotiff"
+    }
+  ],
+  "limitations": [
+    "Synthetic numerical demonstration only"
+  ]
+}

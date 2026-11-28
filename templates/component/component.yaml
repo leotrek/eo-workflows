@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: example-processing
+name: Example processing component
+version: '0.1.0'
+category: processing
+description: Replace with a complete independently executable stage.
+execution:
+  command: [python, main.py]
+  network_required: false
+container:
+  image: example-processing:local
+  architectures: [amd64, arm64]
+inputs:
+  - name: input-data
+    format: json
+outputs:
+  - name: output-data
+    format: json
+resources:
+  cpu_cores: null
+  memory_mb: null
+  gpu_required: false
+limitations:
+  - Template metadata only; copy executable reference stages before implementation.

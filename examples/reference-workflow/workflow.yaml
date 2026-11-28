@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "synthetic-reference",
+  "name": "Synthetic EO reference",
+  "version": "0.1.0",
+  "domain": "synthetic-eo",
+  "description": "Deterministic three-stage numerical demonstration",
+  "inputs": [],
+  "components": [
+    {
+      "id": "prepare",
+      "manifest": "components/prepare/component.yaml"
+    },
+    {
+      "id": "process",
+      "manifest": "components/process/component.yaml"
+    },
+    {
+      "id": "export",
+      "manifest": "components/export/component.yaml"
+    }
+  ],
+  "connections": [
+    {
+      "from": "prepare.image",
+      "to": "process.image"
+    },
+    {
+      "from": "process.index",
+      "to": "export.index"
+    }
+  ],
+  "outputs": [
+    {
+      "name": "mask",
+      "source": "export.mask",
+      "format": "geotiff"
+    }
+  ],
+  "limitations": [
+    "Not a wildfire detection model; synthetic data demonstrates contracts only"
+  ]
+}
